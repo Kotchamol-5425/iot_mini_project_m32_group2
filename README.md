@@ -208,7 +208,8 @@ void loop() {
 
 
 
-โค้ดแก้ข้อมุล WiFi blykn  (ข้อมูลสมมุติ)
+โค้ดแก้ข้อมุล WiFi blykn  
+
 
 
 #define BLYNK_TEMPLATE_ID "TMPL123456"
